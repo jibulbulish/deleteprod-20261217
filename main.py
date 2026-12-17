@@ -1,5 +1,7 @@
 # SPDX-License-Identifier: MIT
 """Delete Prod, Say Please: one polite line, catastrophe as a card."""
+# The joke: a deleted database announced like a thank-you note.
+# The hope: the backup, hugged like a life raft, still floats.
 import os
 from pathlib import Path
 TEXT = (
